@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Thirumurugan</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: #fff;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      z-index: 1000;
+    }
+
+    header h1 { font-size: 1.5rem; }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      transition: color 0.3s;
+    }
+
+    nav a:hover { color: #007bff; }
+
+    .menu-toggle {
+      display: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 600px;
+      margin: auto;
+      justify-items: center; 
+    }
+
+    .skill {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .skill img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 10px;
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .project {
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 10px;
+      background: #fff;
+    }
+    .contact-links a {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 20px;
+      border: 1px solid #007bff;
+      border-radius: 30px;
+      text-decoration: none;
+      color: #007bff;
+      transition: all 0.3s;
+    }
+
+    .contact-links a:hover {
+      background: #007bff;
+      color: #fff;
+    }
+
+    footer {
+      background: #f9f9f9;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+    @media (max-width: 768px) {
+      nav {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        background: #fff;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        padding: 20px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      }
+
+      nav.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Thirumurugan</h1>
+    <span class="menu-toggle">☰</span>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm Thirumurugan, a web developer who loves building responsive, creative, and modern websites.</p>
+  </section>
+  <section id="skills" style="background:#f9f9f9;">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+        <p>HTML5</p>
+      </div>
+      <div class="skill">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+        <p>CSS3</p>
+      </div>
+      <div class="skill">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+        <p>JavaScript</p>
+      </div>
+      <div class="skill">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+        <p>GitHub</p>
+      </div>
+      <div class="skill">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+        <p>Python</p>
+      </div>
+       <div class="skill">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++">
+        <p>C++</p>
+      </div>
+    </div>
+  </section>
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project">
+        <p>Project Title:
+Smart India Hackathon 2025 – [HybridAI: Robust Face-Swap 
+Deepfake Detector] <br>
+<br>One line description:An AI/ML-based system for detecting face-swap deep fake videos by analyzing visual, audio, and temporal inconsistencies to ensure content authenticity.<br>
+<br>Tools/Tech Used:PyTorch, NumPy, DeepFaceLab, Docker<br>
+
+<br>What It Does:<br>
+➡️Accepts video input suspected to be face-swap deep fake
+
+<br>➡️Analyzes facial movements and expressions for abnormalities
+
+<br>➡️Identifies temporal inconsistencies across video frames<br>
+
+<br>My Role:
+
+Worked on video frame analysis using deep learning models<br>
+
+<br>Note:Participated in SIH 2025 at the internal college level.</p>
+      </div>
+    </div>
+  </section>
+  <section id="contact" style="background:#f9f9f9;">
+    <h2>Contact</h2>
+    <div class="contact-links">
+      <a href="mailto:thirumurugananandan2006@gmail.com">Email</a>
+      <a href="https://github.com/thirumurugan1305" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/thirumurugan-a-8a6aa0382?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Thirumurugan. All rights reserved.
+  </footer>
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('nav');
+
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+      menuToggle.textContent = nav.classList.contains('active') ? '✖' : '☰';
+    });
+  </script>
+</body>
+</html>
